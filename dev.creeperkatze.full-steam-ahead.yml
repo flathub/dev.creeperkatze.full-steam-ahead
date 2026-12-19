@@ -41,8 +41,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/creeperkatze/full-steam-ahead.git
-        tag: v1.6.3
-        commit: 4da482e2e365ce5e9c21ea6e40532e43b1754e86
+        tag: v1.6.4
+        commit: 04d7f0f5121d40ae665a40e37eb33616d25ee9ef
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
